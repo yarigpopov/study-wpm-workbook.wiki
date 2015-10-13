@@ -105,8 +105,12 @@ Psychologist Paul Slovic - risk biases
 "1, 2, 3, many,"
 Small numbers matter much more than large numbers. 
 
+[Part 2](https://www.schneier.com/essays/archives/2008/01/the_psychology_of_se2.html)
 
-# How the Human Brain Buys Security
+
+
+# How the Human Brain Buys Security 
+[Link](https://www.schneier.com/essays/archives/2008/07/how_the_human_brain.html)
 People tend to be risk-averse when it comes to gains, and risk-seeking when it comes to losses.
 
 Salespeople have long known there are basically two motivations to get people to buy: greed and fear
@@ -114,6 +118,5 @@ Salespeople have long known there are basically two motivations to get people to
 FUD -- fear, uncertainty, and doubt.
 
 The better solution is not to sell security directly, but to include it as part of a more general product or service.
-
 
 
